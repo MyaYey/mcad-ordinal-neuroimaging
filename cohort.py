@@ -23,7 +23,7 @@ def write_csv(path, rows):
         w.writerows(rows)
 
 
-def prepare():
+def prepare(excluded=(), seed=SEED):
     PRIVATE.mkdir(exist_ok=True, mode=0o700)
     meta = PRIVATE / 'metadata.csv'
     shutil.copyfile(next(ROOT.glob('*.csv')), meta)
@@ -33,7 +33,9 @@ def prepare():
         raise ValueError('Duplicate master IDs')
     for name in ['brant_roi_info.csv','roi_history.txt','BN_Atlas_274_with_cerebellum_without_255.nii.gz']:
         shutil.copyfile(ROOT/ATLAS/name, PRIVATE/name)
-    rng = np.random.default_rng(SEED)
+    excluded = set(excluded)
+    rows = [r for r in rows if r['sub'] not in excluded]
+    rng = np.random.default_rng(seed)
     selected, attempts = [], []
     for group, total in enumerate([67, 67, 66], 1):
         quotas = np.full(7,total//7)
@@ -72,7 +74,10 @@ def prepare():
                 status=type(e).__name__+':'+str(e)
             attempts.append(dict(sub=sub,site=site,group=group,status=status))
     counts = Counter((int(r['Group']),int(r['center'])) for r in selected)
-    assert len(counts)==21 and min(counts.values())>=9 and max(counts.values())<=10
+    assert len(counts)==21
+    if not excluded:
+        assert min(counts.values())>=9 and max(counts.values())<=10
+    assert [sum(v for (g, _), v in counts.items() if g == group) for group in (1, 2, 3)] == [67, 67, 66]
     write_csv(PRIVATE/'cohort.csv', selected)
     write_csv(PRIVATE/'screening.csv',attempts)
     return selected

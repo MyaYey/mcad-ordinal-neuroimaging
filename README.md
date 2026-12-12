@@ -18,7 +18,7 @@ bash run.sbatch
 bash extension.sbatch
 ```
 
-使用 Slurm 时可依次提交这两个单作业脚本。第二步读取第一步产生的 private/cohort.csv、特征和折外预测。若只想查看结果，aggregate.json 和 extension.json 已含论文使用的汇总值。tables.py 根据主分析汇总值生成表格。workflow_figure.py 生成方法流程图的中英文矢量版本。
+使用 Slurm 时可依次提交这两个单作业脚本。第二步读取第一步产生的 private/cohort.csv、特征和折外预测。若只想查看结果，aggregate.json 和 extension.json 已含论文使用的汇总值。tables.py 根据主分析汇总值生成表格。workflow_figure.py 生成方法流程图的中英文矢量版本。evidence_figure.py 使用 aggregate.json 绘制双语六面板结果图；运行前将 nature-figure 的 scripts 目录加入 PYTHONPATH，以启用面板对齐审计。中文图使用 Microsoft YaHei，英文图使用 Arial。两种图均写入 figures/revision/。
 
 ## 文件
 

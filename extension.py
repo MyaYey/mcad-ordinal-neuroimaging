@@ -69,7 +69,7 @@ def conditional_ci(score, ref, site, y):
     return np.quantile(np.mean(draws,0),[.025,.975]).tolist()
 
 
-def main(expected_n=200):
+def main(expected_n=200, absolute_intervals=False):
     rows = list(csv.DictReader((PRIVATE/'cohort.csv').open()))
     ids = [r['sub'] for r in rows]
     y = np.array([int(r['Group'])-1 for r in rows])
@@ -109,6 +109,8 @@ def main(expected_n=200):
             adjacent=[np.mean([concordance(s[site==v],y[site==v],g) for v in sites]) for g in (0,1)],
             mae=np.mean([abs(y[site==v]-pred[key][site==v]).mean() for v in sites]),
             delta=np.mean(per)-c_ref,ci=conditional_ci(s,ref,site,y)))
+        if absolute_intervals:
+            report[-1]['absolute_ci']=(np.asarray(conditional_ci(s,np.zeros(len(s)),site,y))+.5).tolist()
     Path('extension.json').write_text(json.dumps(report,indent=2,allow_nan=False))
 
 

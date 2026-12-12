@@ -1,4 +1,5 @@
 """Build editable workflow schematics at the manuscript's double-column width."""
+import json
 from pathlib import Path
 from xml.etree import ElementTree as ET
 import matplotlib
@@ -178,18 +179,20 @@ def matrix(d,x,y):
             d.rect(x+3.4*j,y+3.4*i,3.1,3.1,shades[value],'none')
 
 
-def draw(lang):
+def draw(lang,n,screened):
     import math
     d=Drawing(lang)
     d.section('stage-headings')
     for x,en,zh in [(34,'Acquisition','多中心采集'),(144,'Brain parcellation','脑区划分'),
-                    (260,'Feature families','特征提取'),(360,'Center-wise fitting','逐中心建模'),(463,'Ordinal score','有序评分')]:
+                    (260,'Feature families','特征提取'),(360,'Full-cohort validation','全队列逐中心验证'),(463,'Ordinal score','有序评分')]:
         d.text(x,11,en,zh,True)
     d.section('seven-scanners')
     for y,xs in [(32,[3,20,37,54]),(52,[11.5,28.5,45.5])]:
         for x in xs: scanner(d,x,y,.91)
     d.text(35,85,'7 imaging centers','7 个影像中心',True)
-    d.text(35,98,'HC · MCI · AD','HC · MCI · AD')
+    d.text(35,99,f'{screened} screened',f'筛查 {screened} 人')
+    d.text(35,110,f'{n} eligible',f'纳入 {n} 人')
+    d.text(35,122,'HC · MCI · AD','HC · MCI · AD')
     d.section('parcelled-cortex')
     cortex(d)
     d.text(144,124,'273 labeled parcels','273 个有标签的脑区',True)
@@ -235,18 +238,18 @@ def draw(lang):
     d.line([(402,59),(426,59)],arrow=True)
     d.section('cohort-verification')
     d.rect(2,151,416,60,'#f1f6f5','none')
-    d.text(45,166,'Replication design','复核设计',True)
-    d.text(135,166,'Development cohort','开发样本',True)
-    d.text(135,179,'200 participants','200 名受试者')
-    d.text(135,191,'Seven outer folds','七折留一中心验证')
-    d.text(253,166,'Frozen radial kernel','冻结径向核模型',True)
-    d.text(253,179,'Fit to six development sites','用开发集的六个中心拟合')
-    d.text(253,191,'Apply at the held-out site','应用于本折留出中心')
-    d.text(374,166,'Verification cohort','复核样本',True)
-    d.text(374,179,'200 additional participants','另 200 名受试者')
-    d.text(374,191,'Same seven centers','来自相同七个中心')
-    d.line([(180,177),(202,177)],arrow=True)
-    d.line([(306,177),(329,177)],arrow=True)
+    d.text(45,166,'Frozen radial kernel','冻结径向核模型',True)
+    d.text(145,166,'Development','前期开发',True)
+    d.text(145,179,'200 participants','200 名受试者')
+    d.text(145,191,'Six sites fit each fold','每折用六个中心拟合')
+    d.text(255,166,'Locked verification','锁定复核',True)
+    d.text(255,179,'200 other participants','另 200 名受试者')
+    d.text(255,191,'Original site-specific fits','使用原有各折模型')
+    d.text(365,166,'Remaining cohort','其余合格受试者',True)
+    d.text(365,179,f'{n-400} additional participants',f'另 {n-400} 名受试者')
+    d.text(365,191,'Same frozen fits','沿用冻结的各折模型')
+    d.line([(181,177),(202,177)],arrow=True)
+    d.line([(303,177),(320,177)],arrow=True)
     d.section('external-cognition')
     d.text(464,164,'Cognition analysis','认知关联评估',True)
     d.text(464,178,'Score vs. MMSE','评分与实测 MMSE')
@@ -257,7 +260,9 @@ def draw(lang):
 
 if __name__=='__main__':
     OUT.mkdir(parents=True,exist_ok=True)
+    data=json.loads((OUT.parents[1]/'full_aggregate.json').read_text(encoding='utf8'))
+    n=sum(sum(cell['counts']) for cell in data['cohort'])
     for language in ['en','zh']:
-        draw(language)
+        draw(language,n,data['screened'])
 
 

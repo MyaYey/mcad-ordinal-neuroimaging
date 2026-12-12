@@ -1,4 +1,5 @@
 """Run the exhaustive nested analysis and a development-frozen sensitivity analysis."""
+import argparse
 import csv
 import json
 import os
@@ -56,29 +57,47 @@ def frozen_remainder(rows, blocks):
     write_csv(PRIVATE/'frozen_remainder_predictions.csv',records)
     s,y,site,cl=s[fresh],labels[fresh],center[fresh],predicted[fresh]
     cs=np.unique(site)
-    def rank(adj=None):
-        return [concordance(s[site==v],y[site==v],adj) for v in cs]
-    return dict(n=len(s),counts=np.bincount(y,minlength=3).tolist(),by_center=rank(),C=np.mean(rank()),
-        ci=(np.asarray(conditional_ci(s,np.zeros(len(s)),site,y))+.5).tolist(),
-        adj=[np.mean(rank(g)) for g in (0,1)],mae=np.mean([np.abs(cl[site==v]-y[site==v]).mean() for v in cs]))
+    rank_centers = [v for v in cs if len(np.unique(y[site==v]))>=2]
+    estimable = np.isin(site,rank_centers)
+    site_concordance = [concordance(s[site==v],y[site==v]) for v in rank_centers]
+    adjacent = []
+    adjacent_ncenters = []
+    for g in (0,1):
+        available = [v for v in cs if set((g,g+1)).issubset(y[site==v])]
+        adjacent.append(np.mean([concordance(s[site==v],y[site==v],g) for v in available]))
+        adjacent_ncenters.append(len(available))
+    return dict(n=len(s),adjacent_ncenters=adjacent_ncenters,counts=np.bincount(y,minlength=3).tolist(),by_center=site_concordance,rank_centers=[int(v) for v in rank_centers],C=np.mean(site_concordance),
+        ci=(np.asarray(conditional_ci(s[estimable],np.zeros(estimable.sum()),site[estimable],y[estimable]))+.5).tolist(),
+        adj=adjacent,mae=np.mean([np.abs(cl[site==v]-y[site==v]).mean() for v in cs]))
 
 
 def main():
-    if PRIVATE.exists():
-        raise RuntimeError('Use a new private working directory')
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--resume-features',action='store_true',
+        help='Reuse the complete cohort and feature checkpoint in this private run directory')
+    args=parser.parse_args()
     check_omega()
-    rows=prepare(census=True)
+    if args.resume_features:
+        rows=read_rows(PRIVATE/'cohort.csv')
+        with np.load(PRIVATE/'features.npz') as saved:
+            blocks={k:saved[k] for k in saved.files}
+        assert len(read_rows(PRIVATE/'screening.csv'))==809
+        assert all(len(b)==len(rows) for b in blocks.values())
+    else:
+        if PRIVATE.exists():
+            raise RuntimeError('Use a new private working directory')
+        rows=prepare(census=True)
+        config=setup()
+        vectors=[extract(r,config) for r in rows]
+        blocks={k:np.stack([v[k] for v in vectors]) for k in vectors[0]}
+        np.savez_compressed(PRIVATE/'features.npz',**blocks)
     assert len({r['sha256'] for r in rows})==len(rows)
     print('Eligible:',len(rows),flush=True)
-    config=setup()
-    vectors=[extract(r,config) for r in rows]
-    blocks={k:np.stack([v[k] for v in vectors]) for k in vectors[0]}
-    np.savez_compressed(PRIVATE/'features.npz',**blocks)
     data=frozen_remainder(rows,blocks)
     Path('full_remainder.json').write_text(json.dumps(data,indent=2,allow_nan=False))
     summarize(rows,run(rows,blocks))
     Path('aggregate.json').rename('full_aggregate.json')
-    run_kernels(expected_n=len(rows))
+    run_kernels(expected_n=len(rows),absolute_intervals=True)
     Path('extension.json').rename('full_kernels.json')
 
 

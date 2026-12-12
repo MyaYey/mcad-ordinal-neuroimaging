@@ -7,7 +7,7 @@
     <text x="34" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">多中心采集</text>
     <text x="144" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">脑区划分</text>
     <text x="260" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">特征提取</text>
-    <text x="360" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">逐中心建模</text>
+    <text x="360" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">全队列逐中心验证</text>
     <text x="463" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">有序评分</text>
   </g>
   <g id="seven-scanners">
@@ -40,7 +40,9 @@
     <rect x="51.051" y="59.098" width="3.4579999999999997" height="5.187" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
     <polyline points="49.868,64.285 55.692,64.285" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
     <text x="35" y="85" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">7 个影像中心</text>
-    <text x="35" y="98" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">HC · MCI · AD</text>
+    <text x="35" y="99" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">筛查 809 人</text>
+    <text x="35" y="110" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">纳入 771 人</text>
+    <text x="35" y="122" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">HC · MCI · AD</text>
   </g>
   <g id="parcelled-cortex">
     <path d="M 147.85 84.6 C 154.15 87.75 157.3 90.9 156.25 97.2 C 156.25 103.5 160.45 107.7 162.55 111.9 C 159.4 114.0 155.2 111.9 152.05 108.75 C 147.85 102.45 143.65 96.15 143.65 91.95 Z" fill="#e8ebdf" stroke="#8c9a8b" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
@@ -167,20 +169,20 @@
   </g>
   <g id="cohort-verification">
     <rect x="2" y="151" width="416" height="60" fill="#f1f6f5" stroke="none" stroke-width=".65" />
-    <text x="45" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">复核设计</text>
-    <text x="135" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">开发样本</text>
-    <text x="135" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">200 名受试者</text>
-    <text x="135" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">七折留一中心验证</text>
-    <text x="253" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">冻结径向核模型</text>
-    <text x="253" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">用开发集的六个中心拟合</text>
-    <text x="253" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">应用于本折留出中心</text>
-    <text x="374" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">复核样本</text>
-    <text x="374" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">另 200 名受试者</text>
-    <text x="374" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">来自相同七个中心</text>
-    <polyline points="180,177 202,177" fill="none" stroke="#456873" stroke-width=".8" />
+    <text x="45" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">冻结径向核模型</text>
+    <text x="145" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">前期开发</text>
+    <text x="145" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">200 名受试者</text>
+    <text x="145" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">每折用六个中心拟合</text>
+    <text x="255" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">锁定复核</text>
+    <text x="255" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">另 200 名受试者</text>
+    <text x="255" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">使用原有各折模型</text>
+    <text x="365" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">其余合格受试者</text>
+    <text x="365" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">另 371 名受试者</text>
+    <text x="365" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">沿用冻结的各折模型</text>
+    <polyline points="181,177 202,177" fill="none" stroke="#456873" stroke-width=".8" />
     <polygon points="202,177 198.0,175.1 198.0,178.9" fill="#456873" />
-    <polyline points="306,177 329,177" fill="none" stroke="#456873" stroke-width=".8" />
-    <polygon points="329,177 325.0,175.1 325.0,178.9" fill="#456873" />
+    <polyline points="303,177 320,177" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="320,177 316.0,175.1 316.0,178.9" fill="#456873" />
   </g>
   <g id="external-cognition">
     <text x="464" y="164" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">认知关联评估</text>

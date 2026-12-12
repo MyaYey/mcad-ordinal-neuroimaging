@@ -69,13 +69,13 @@ def conditional_ci(score, ref, site, y):
     return np.quantile(np.mean(draws,0),[.025,.975]).tolist()
 
 
-def main():
+def main(expected_n=200):
     rows = list(csv.DictReader((PRIVATE/'cohort.csv').open()))
     ids = [r['sub'] for r in rows]
     y = np.array([int(r['Group'])-1 for r in rows])
     site = np.array([int(r['center']) for r in rows])
     sites = np.unique(site)
-    assert len(set(ids))==200 and len(sites)==7
+    assert len(set(ids))==len(ids)==expected_n and len(sites)==7
     with np.load(PRIVATE/'features.npz') as archive:
         data = {k:archive[k] for k in BLOCKS}
     baseline = {r['sub']:float(r['score']) for r in csv.DictReader((PRIVATE/'predictions.csv').open()) if r['model']=='Edge control'}

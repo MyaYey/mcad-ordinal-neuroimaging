@@ -23,7 +23,7 @@ def write_csv(path, rows):
         w.writerows(rows)
 
 
-def prepare(excluded=(), seed=SEED):
+def prepare(excluded=(), seed=SEED, *, census=False):
     PRIVATE.mkdir(exist_ok=True, mode=0o700)
     meta = PRIVATE / 'metadata.csv'
     shutil.copyfile(next(ROOT.glob('*.csv')), meta)
@@ -42,9 +42,11 @@ def prepare(excluded=(), seed=SEED):
         quotas[rng.permutation(7)[:total%7]] += 1
         pools = {s:list(rng.permutation([r for r in rows if int(r['Group'])==group and int(r['center'])==s])) for s in range(1,8)}
         accepted = Counter()
-        while sum(accepted.values()) < total:
+        while census or sum(accepted.values()) < total:
             sites = sorted((s for s in pools if pools[s]),key=lambda s:(accepted[s]>=quotas[s-1],accepted[s],s))
             if not sites:
+                if census:
+                    break
                 raise RuntimeError('Insufficient eligible subjects')
             site = sites[0]
             r = pools[site].pop()
@@ -75,9 +77,12 @@ def prepare(excluded=(), seed=SEED):
             attempts.append(dict(sub=sub,site=site,group=group,status=status))
     counts = Counter((int(r['Group']),int(r['center'])) for r in selected)
     assert len(counts)==21
-    if not excluded:
+    if census:
+        assert len(attempts) == len(rows) == len({r['sub'] for r in attempts})
+    elif not excluded:
         assert min(counts.values())>=9 and max(counts.values())<=10
-    assert [sum(v for (g, _), v in counts.items() if g == group) for group in (1, 2, 3)] == [67, 67, 66]
+    if not census:
+        assert [sum(v for (g, _), v in counts.items() if g == group) for group in (1, 2, 3)] == [67, 67, 66]
     write_csv(PRIVATE/'cohort.csv', selected)
     write_csv(PRIVATE/'screening.csv',attempts)
     return selected

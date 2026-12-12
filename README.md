@@ -27,3 +27,9 @@ bash extension.sbatch
 - extension.py、extension_protocol.md 实现完整特征线性核及径向基核的探索性比较。
 - private/ 用于本地受限数据和逐人预测，已列入 Git 忽略规则。
 
+
+## 新增 200 人的锁定验证
+
+验证协议排除开发阶段全部 207 名已筛查候选者，在相同七个中心另筛查 212 人，纳入 200 人。预先指定的径向基核配置复用开发折的惩罚参数，各中心的新增个体均由仅在其他六个中心原样本上拟合的模型评分。中心等权一致性为 0.704（条件 95% 区间 0.643–0.763），HC–MCI 和 MCI–AD 分别为 0.589 和 0.738。开发与验证均来自 MCAD，跨队列泛化仍待检验。协议、执行代码和汇总结果见 verification_protocol.md、verification.py、verification.json。
+
+在已运行开发与扩展实验的前提下，将 MCAD_DEVELOPMENT_PRIVATE 指向含 cohort.csv、screening.csv、features.npz 和 extension_predictions.csv 的开发阶段 private 目录。设置 MCAD_ROOT 后，在新的受限工作目录放置仓库 Python 源码和 verification.sbatch，运行一次 sbatch verification.sbatch。该作业会建立新的 private 目录并输出 verification.json。公开仓库中的 figures/revision/ 包含双语流程图 PDF、可编辑 SVG 及图注。

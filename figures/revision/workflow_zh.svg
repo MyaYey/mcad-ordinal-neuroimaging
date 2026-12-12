@@ -1,0 +1,192 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="510pt" height="215pt" viewBox="0 0 510 215">
+  <g id="canvas">
+    <rect x="0" y="0" width="510" height="215" fill="white" stroke="none" stroke-width=".65" />
+  </g>
+  <g id="stage-headings">
+    <text x="34" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">多中心采集</text>
+    <text x="144" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">脑区划分</text>
+    <text x="260" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">特征提取</text>
+    <text x="360" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">逐中心建模</text>
+    <text x="463" y="11" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">有序评分</text>
+  </g>
+  <g id="seven-scanners">
+    <path d="M 3.0 39.28 C 3.0 30.18 17.560000000000002 30.18 17.560000000000002 39.28 C 17.560000000000002 41.1 17.560000000000002 42.92 17.560000000000002 42.92 C 13.01 42.92 7.55 42.92 3.0 42.92 C 3.0 42.92 3.0 41.1 3.0 39.28 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="10.280000000000001" cy="37.642" r="3.2760000000000002" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="8.551" y="39.098" width="3.4579999999999997" height="5.187" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="7.368,44.285 13.192,44.285" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 20.0 39.28 C 20.0 30.18 34.56 30.18 34.56 39.28 C 34.56 41.1 34.56 42.92 34.56 42.92 C 30.009999999999998 42.92 24.55 42.92 20.0 42.92 C 20.0 42.92 20.0 41.1 20.0 39.28 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="27.28" cy="37.642" r="3.2760000000000002" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="25.551000000000002" y="39.098" width="3.4579999999999997" height="5.187" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="24.368000000000002,44.285 30.192,44.285" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 37.0 39.28 C 37.0 30.18 51.56 30.18 51.56 39.28 C 51.56 41.1 51.56 42.92 51.56 42.92 C 47.01 42.92 41.55 42.92 37.0 42.92 C 37.0 42.92 37.0 41.1 37.0 39.28 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="44.28" cy="37.642" r="3.2760000000000002" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="42.551" y="39.098" width="3.4579999999999997" height="5.187" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="41.368,44.285 47.192,44.285" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 54.0 39.28 C 54.0 30.18 68.56 30.18 68.56 39.28 C 68.56 41.1 68.56 42.92 68.56 42.92 C 64.01 42.92 58.55 42.92 54.0 42.92 C 54.0 42.92 54.0 41.1 54.0 39.28 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="61.28" cy="37.642" r="3.2760000000000002" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="59.551" y="39.098" width="3.4579999999999997" height="5.187" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="58.368,44.285 64.19200000000001,44.285" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 11.5 59.28 C 11.5 50.18 26.060000000000002 50.18 26.060000000000002 59.28 C 26.060000000000002 61.1 26.060000000000002 62.92 26.060000000000002 62.92 C 21.509999999999998 62.92 16.05 62.92 11.5 62.92 C 11.5 62.92 11.5 61.1 11.5 59.28 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="18.78" cy="57.642" r="3.2760000000000002" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="17.051000000000002" y="59.098" width="3.4579999999999997" height="5.187" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="15.868,64.285 21.692,64.285" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 28.5 59.28 C 28.5 50.18 43.06 50.18 43.06 59.28 C 43.06 61.1 43.06 62.92 43.06 62.92 C 38.51 62.92 33.05 62.92 28.5 62.92 C 28.5 62.92 28.5 61.1 28.5 59.28 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="35.78" cy="57.642" r="3.2760000000000002" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="34.051" y="59.098" width="3.4579999999999997" height="5.187" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="32.868,64.285 38.692,64.285" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 45.5 59.28 C 45.5 50.18 60.06 50.18 60.06 59.28 C 60.06 61.1 60.06 62.92 60.06 62.92 C 55.51 62.92 50.05 62.92 45.5 62.92 C 45.5 62.92 45.5 61.1 45.5 59.28 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="52.78" cy="57.642" r="3.2760000000000002" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="51.051" y="59.098" width="3.4579999999999997" height="5.187" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="49.868,64.285 55.692,64.285" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <text x="35" y="85" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">7 个影像中心</text>
+    <text x="35" y="98" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">HC · MCI · AD</text>
+  </g>
+  <g id="parcelled-cortex">
+    <path d="M 147.85 84.6 C 154.15 87.75 157.3 90.9 156.25 97.2 C 156.25 103.5 160.45 107.7 162.55 111.9 C 159.4 114.0 155.2 111.9 152.05 108.75 C 147.85 102.45 143.65 96.15 143.65 91.95 Z" fill="#e8ebdf" stroke="#8c9a8b" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 155.2 81.45 C 166.75 77.25 177.25 79.35 180.4 86.7 C 185.65 96.15 179.35000000000002 103.5 168.85000000000002 103.5 C 160.45 103.5 152.05 98.25 151.0 94.05 C 147.85 88.80000000000001 151.0 84.6 155.2 81.45 Z" fill="#dae8e2" stroke="#769384" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 154.15 87.75 C 161.5 88.80000000000001 173.05 89.85 179.35000000000002 87.75" fill="none" stroke="#75949a" stroke-width="0.56" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 155.2 90.375 C 161.5 91.635 173.05 92.58000000000001 178.3 90.58500000000001" fill="none" stroke="#75949a" stroke-width="0.56" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 156.25 93.0 C 161.5 94.47 173.05 95.31 177.25 93.42" fill="none" stroke="#75949a" stroke-width="0.56" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 157.3 95.625 C 161.5 97.30499999999999 173.05 98.04 176.2 96.25500000000001" fill="none" stroke="#75949a" stroke-width="0.56" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 90.1 73.05000000000001 C 88.0 70.95 90.1 63.6 93.25 60.45 C 92.2 55.2 96.4 51.0 100.6 49.95 C 101.65 43.65 109.0 40.5 114.25 41.55 C 118.45 36.3 125.80000000000001 34.2 132.1 36.3 C 138.4 31.05 146.8 33.15 151.0 34.2 C 159.4 31.05 167.8 36.3 170.95 40.5 C 179.35000000000002 40.5 185.65 47.85 186.7 55.2 C 195.10000000000002 58.35 198.25 66.75 196.15 74.1 C 198.25 81.45 191.95 85.65 186.7 87.75 C 182.5 93.0 175.15 93.0 168.85000000000002 90.9 C 161.5 94.05 154.15 90.9 149.95 89.85 C 143.65 96.15 133.15 100.35000000000001 124.75 99.3 C 117.4 99.3 114.25 94.05 114.25 88.80000000000001 C 107.95 87.75 103.75 83.55000000000001 102.7 80.4 C 96.4 82.5 91.15 78.30000000000001 90.1 73.05000000000001 Z" fill="#e4eeee" stroke="#537783" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 102.7 52.05 C 105.85 46.8 111.1 44.7 116.35 45.75 C 121.6 48.900000000000006 121.6 55.2 116.35 58.35 C 111.1 62.550000000000004 107.95 61.5 103.75 62.550000000000004 C 99.55 60.45 99.55 55.2 102.7 52.05 Z" fill="#bdd6d5" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 133.15 41.55 C 139.45 35.25 145.75 37.35 147.85 41.55 C 149.95 46.8 143.65 48.900000000000006 145.75 54.150000000000006 C 141.55 59.400000000000006 137.35 59.400000000000006 134.2 54.150000000000006 C 132.1 48.900000000000006 128.95 46.8 133.15 41.55 Z" fill="#90c0b7" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 141.55 72.0 C 147.85 66.75 154.15 65.7 160.45 69.9 C 163.60000000000002 72.0 165.7 76.2 161.5 79.35 C 152.05 81.45 148.9 87.75 140.5 86.7 C 134.2 83.55000000000001 138.4 77.25 141.55 72.0 Z" fill="#76afa3" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 169.9 49.95 C 176.2 46.8 181.45 53.1 180.4 58.35 C 180.4 62.550000000000004 174.10000000000002 63.6 170.95 66.75 C 166.75 67.80000000000001 162.55 64.65 163.60000000000002 60.45 C 164.65 56.25 169.9 54.150000000000006 169.9 49.95 Z" fill="#bed6d8" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 98.5 64.65 C 100.6 59.400000000000006 105.85 59.400000000000006 106.9 55.2 C 107.95 51.0 113.2 51.0 115.3 48.900000000000006" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 96.4 70.95 C 102.7 65.7 111.1 68.85 114.25 63.6 C 117.4 57.3 124.75 60.45 125.80000000000001 55.2" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 105.85 76.2 C 111.1 70.95 118.45 74.1 122.65 69.9 C 127.9 65.7 128.95 62.550000000000004 133.15 61.5" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 118.45 43.65 C 122.65 45.75 120.55000000000001 49.95 124.75 52.05 C 126.85 54.150000000000006 130.0 53.1 130.0 57.3" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 126.85 40.5 C 130.0 42.6 126.85 46.8 131.05 49.95" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 139.45 38.4 C 133.15 44.7 139.45 48.900000000000006 138.4 54.150000000000006 C 137.35 58.35 141.55 59.400000000000006 141.55 64.65" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 152.05 38.4 C 157.3 45.75 148.9 47.85 149.95 53.1 C 151.0 59.400000000000006 144.7 60.45 145.75 65.7" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 159.4 40.5 C 163.60000000000002 45.75 159.4 48.900000000000006 157.3 53.1 C 154.15 56.25 157.3 58.35 152.05 62.550000000000004" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 169.9 44.7 C 172.0 48.900000000000006 165.7 52.05 165.7 55.2 C 166.75 58.35 161.5 59.400000000000006 159.4 62.550000000000004" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 183.55 60.45 C 178.3 58.35 176.2 64.65 172.0 65.7 C 166.75 66.75 167.8 70.95 163.60000000000002 72.0" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 113.2 84.6 C 119.5 80.4 126.85 79.35 131.05 75.15 C 138.4 67.80000000000001 146.8 66.75 155.2 65.7" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 121.6 90.9 C 127.9 83.55000000000001 135.25 84.6 138.4 79.35 C 141.55 75.15 147.85 75.15 152.05 72.0" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 131.05 93.0 C 135.25 88.80000000000001 141.55 89.85 145.75 84.6 C 151.0 80.4 159.4 82.5 162.55 77.25" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 164.65 84.6 C 168.85000000000002 81.45 173.05 83.55000000000001 177.25 79.35 C 181.45 76.2 185.65 77.25 190.9 73.05000000000001" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 183.55 68.85 C 187.75 68.85 188.8 65.7 191.95 66.75" fill="none" stroke="#75949a" stroke-width="0.85" stroke-linejoin="round" stroke-linecap="round" />
+    <text x="144" y="124" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">273 个有标签的脑区</text>
+    <text x="144" y="136" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">TR 2 秒 · 170–230 帧</text>
+  </g>
+  <g id="feature-glyphs">
+    <polyline points="214.0,42 215.5,43 217.0,41 218.5,38 220.0,43 221.5,45 223.0,42 224.5,40 226.0,46 227.5,42 229.0,37 230.5,45 232.0,43" stroke="#267366" fill="none" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" />
+    <rect x="215.0" y="65.0" width="3.1" height="3.1" fill="#367c75" stroke="none" stroke-width=".65" />
+    <rect x="218.4" y="65.0" width="3.1" height="3.1" fill="#6eaaa1" stroke="none" stroke-width=".65" />
+    <rect x="221.8" y="65.0" width="3.1" height="3.1" fill="#c5dedd" stroke="none" stroke-width=".65" />
+    <rect x="225.2" y="65.0" width="3.1" height="3.1" fill="#9ec7c3" stroke="none" stroke-width=".65" />
+    <rect x="215.0" y="68.4" width="3.1" height="3.1" fill="#6eaaa1" stroke="none" stroke-width=".65" />
+    <rect x="218.4" y="68.4" width="3.1" height="3.1" fill="#367c75" stroke="none" stroke-width=".65" />
+    <rect x="221.8" y="68.4" width="3.1" height="3.1" fill="#9ec7c3" stroke="none" stroke-width=".65" />
+    <rect x="225.2" y="68.4" width="3.1" height="3.1" fill="#eff5f4" stroke="none" stroke-width=".65" />
+    <rect x="215.0" y="71.8" width="3.1" height="3.1" fill="#c5dedd" stroke="none" stroke-width=".65" />
+    <rect x="218.4" y="71.8" width="3.1" height="3.1" fill="#9ec7c3" stroke="none" stroke-width=".65" />
+    <rect x="221.8" y="71.8" width="3.1" height="3.1" fill="#367c75" stroke="none" stroke-width=".65" />
+    <rect x="225.2" y="71.8" width="3.1" height="3.1" fill="#6eaaa1" stroke="none" stroke-width=".65" />
+    <rect x="215.0" y="75.2" width="3.1" height="3.1" fill="#9ec7c3" stroke="none" stroke-width=".65" />
+    <rect x="218.4" y="75.2" width="3.1" height="3.1" fill="#eff5f4" stroke="none" stroke-width=".65" />
+    <rect x="221.8" y="75.2" width="3.1" height="3.1" fill="#6eaaa1" stroke="none" stroke-width=".65" />
+    <rect x="225.2" y="75.2" width="3.1" height="3.1" fill="#367c75" stroke="none" stroke-width=".65" />
+    <polyline points="216,108 230,108 223,96 216,108" stroke="#267366" fill="none" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="223" cy="104" r="2" fill="#a6c8c1" stroke="none" stroke-width="0.7" />
+    <circle cx="216" cy="108" r="2.3" fill="white" stroke="#267366" stroke-width="0.9" />
+    <circle cx="230" cy="108" r="2.3" fill="white" stroke="#267366" stroke-width="0.9" />
+    <circle cx="223" cy="96" r="2.3" fill="white" stroke="#267366" stroke-width="0.9" />
+    <text x="267" y="40" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">脑区内动力学</text>
+    <text x="269" y="51" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">819 项指标</text>
+    <text x="267" y="71" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">两两功能连接</text>
+    <text x="269" y="82" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">55 项均值 / 561 条边</text>
+    <text x="267" y="102" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">三元 O 信息</text>
+    <text x="269" y="113" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">70 项分符号汇总</text>
+  </g>
+  <g id="training-centers">
+    <path d="M 327.0 39.92 C 327.0 32.52 338.84 32.52 338.84 39.92 C 338.84 41.4 338.84 42.879999999999995 338.84 42.879999999999995 C 335.14 42.879999999999995 330.7 42.879999999999995 327.0 42.879999999999995 C 327.0 42.879999999999995 327.0 41.4 327.0 39.92 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="332.92" cy="38.588" r="2.664" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="331.514" y="39.772" width="2.812" height="4.218" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="330.552,43.99 335.288,43.99" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 342.0 39.92 C 342.0 32.52 353.84 32.52 353.84 39.92 C 353.84 41.4 353.84 42.879999999999995 353.84 42.879999999999995 C 350.14 42.879999999999995 345.7 42.879999999999995 342.0 42.879999999999995 C 342.0 42.879999999999995 342.0 41.4 342.0 39.92 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="347.92" cy="38.588" r="2.664" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="346.514" y="39.772" width="2.812" height="4.218" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="345.552,43.99 350.288,43.99" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 357.0 39.92 C 357.0 32.52 368.84 32.52 368.84 39.92 C 368.84 41.4 368.84 42.879999999999995 368.84 42.879999999999995 C 365.14 42.879999999999995 360.7 42.879999999999995 357.0 42.879999999999995 C 357.0 42.879999999999995 357.0 41.4 357.0 39.92 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="362.92" cy="38.588" r="2.664" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="361.514" y="39.772" width="2.812" height="4.218" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="360.552,43.99 365.288,43.99" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 327.0 58.92 C 327.0 51.52 338.84 51.52 338.84 58.92 C 338.84 60.4 338.84 61.879999999999995 338.84 61.879999999999995 C 335.14 61.879999999999995 330.7 61.879999999999995 327.0 61.879999999999995 C 327.0 61.879999999999995 327.0 60.4 327.0 58.92 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="332.92" cy="57.588" r="2.664" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="331.514" y="58.772" width="2.812" height="4.218" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="330.552,62.99 335.288,62.99" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 342.0 58.92 C 342.0 51.52 353.84 51.52 353.84 58.92 C 353.84 60.4 353.84 61.879999999999995 353.84 61.879999999999995 C 350.14 61.879999999999995 345.7 61.879999999999995 342.0 61.879999999999995 C 342.0 61.879999999999995 342.0 60.4 342.0 58.92 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="347.92" cy="57.588" r="2.664" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="346.514" y="58.772" width="2.812" height="4.218" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="345.552,62.99 350.288,62.99" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M 357.0 58.92 C 357.0 51.52 368.84 51.52 368.84 58.92 C 368.84 60.4 368.84 61.879999999999995 368.84 61.879999999999995 C 365.14 61.879999999999995 360.7 61.879999999999995 357.0 61.879999999999995 C 357.0 61.879999999999995 357.0 60.4 357.0 58.92 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="362.92" cy="57.588" r="2.664" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="361.514" y="58.772" width="2.812" height="4.218" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="360.552,62.99 365.288,62.99" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <text x="350" y="81" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">训练：6</text>
+    <text x="350" y="93" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">内层按中心调参</text>
+    <path d="M 382.0 52.08 C 382.0 41.98 398.16 41.98 398.16 52.08 C 398.16 54.1 398.16 56.120000000000005 398.16 56.120000000000005 C 393.11 56.120000000000005 387.05 56.120000000000005 382.0 56.120000000000005 C 382.0 56.120000000000005 382.0 54.1 382.0 52.08 Z" fill="#dce8e9" stroke="#456873" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round" />
+    <circle cx="390.08" cy="50.262" r="3.636" fill="white" stroke="#456873" stroke-width="0.65" />
+    <rect x="388.161" y="51.878" width="3.8379999999999996" height="5.757000000000001" fill="#7c9fa4" stroke="#456873" stroke-width=".65" />
+    <polyline points="386.848,57.635 393.312,57.635" stroke="#456873" fill="none" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round" />
+    <text x="390" y="81" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">测试：1</text>
+  </g>
+  <g id="score-scale">
+    <polyline points="433.0,76.0 433.04111395736277,74.42992131271168 433.1643431389518,72.86414610197039 433.3693497821459,71.30696604879307 433.6555719779858,69.76264927546723 434.02222521132796,68.23542864692438 434.4683045111454,66.72949016875157 434.99258720508396,65.24896151364099 435.59363627072196,63.79790070772599 436.269804274349,62.3802850078136 437.01923788646684,61.0 437.8398829616373,59.6608289495492 438.72949016875157,58.366442431225806 439.6856211562909,57.12038826850487 440.7056552356782,55.92608180923425 441.7867965644036,54.78679656440357 442.92608180923423,53.70565523567817 444.1203882685049,52.68562115629087 445.36644243122583,51.729490168751575 446.66082894954917,50.83988296163728 448.0,50.01923788646684 449.3802850078136,49.269804274348964 450.797900707726,48.59363627072197 452.248961513641,47.99258720508395 453.72949016875157,47.46830451114539 455.2354286469244,47.02222521132795 456.76264927546725,46.65557197798583 458.3069660487931,46.36934978214587 459.8641461019704,46.16434313895179 461.4299213127117,46.04111395736278 463.0,46.0 464.5700786872883,46.04111395736278 466.1358538980296,46.1643431389518 467.6930339512069,46.36934978214587 469.2373507245328,46.65557197798583 470.7645713530756,47.02222521132795 472.27050983124843,47.46830451114539 473.751038486359,47.99258720508395 475.202099292274,48.59363627072197 476.6197149921864,49.26980427434897 478.0,50.01923788646684 479.33917105045083,50.83988296163727 480.6335575687742,51.729490168751575 481.8796117314951,52.68562115629087 483.07391819076577,53.705655235678165 484.2132034355964,54.78679656440357 485.2943447643218,55.92608180923425 486.3143788437091,57.12038826850488 487.27050983124843,58.366442431225806 488.1601170383627,59.660828949549185 488.98076211353316,61.00000000000001 489.730195725651,62.3802850078136 490.40636372927804,63.797900707726 491.00741279491604,65.24896151364099 491.5316954888546,66.72949016875158 491.97777478867204,68.23542864692439 492.3444280220142,69.76264927546723 492.6306502178541,71.30696604879307 492.8356568610482,72.8641461019704 492.95888604263723,74.42992131271168 493.0,75.99999999999999" stroke="#456873" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <polyline points="437.0,76.0 433.0,76.0" stroke="#456873" fill="none" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <polyline points="444.6152236891498,57.61522368914976 441.7867965644036,54.78679656440357" stroke="#456873" fill="none" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <polyline points="463.0,50.0 463.0,46.0" stroke="#456873" fill="none" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <polyline points="481.3847763108502,57.61522368914976 484.2132034355964,54.78679656440357" stroke="#456873" fill="none" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <polyline points="489.0,76.0 493.0,76.0" stroke="#456873" fill="none" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round" />
+    <text x="433" y="89" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">0</text>
+    <text x="493" y="89" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">100</text>
+    <text x="463" y="76" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">S</text>
+    <text x="463" y="103" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">期望诊断等级</text>
+    <text x="463" y="115" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">50 × [P(MCI) + 2P(AD)]</text>
+  </g>
+  <g id="feature-flow">
+    <polyline points="70,61 86,61" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="86,61 82.0,59.1 82.0,62.9" fill="#456873" />
+    <polyline points="199,73 205,73" fill="none" stroke="#456873" stroke-width=".8" />
+    <polyline points="205,42 205,103" stroke="#456873" fill="none" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" />
+    <polyline points="205,42 212,42" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="212,42 208.0,40.1 208.0,43.9" fill="#456873" />
+    <polyline points="205,73 212,73" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="212,73 208.0,71.1 208.0,74.9" fill="#456873" />
+    <polyline points="205,103 212,103" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="212,103 208.0,101.1 208.0,104.9" fill="#456873" />
+    <polyline points="307,42 312,42 312,103 307,103" stroke="#456873" fill="none" stroke-width="0.75" stroke-linejoin="round" stroke-linecap="round" />
+    <polyline points="307,73 323,73" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="323,73 319.0,71.1 319.0,74.9" fill="#456873" />
+    <polyline points="402,59 426,59" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="426,59 422.0,57.1 422.0,60.9" fill="#456873" />
+  </g>
+  <g id="cohort-verification">
+    <rect x="2" y="151" width="416" height="60" fill="#f1f6f5" stroke="none" stroke-width=".65" />
+    <text x="45" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">复核设计</text>
+    <text x="135" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">开发样本</text>
+    <text x="135" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">200 名受试者</text>
+    <text x="135" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">七折留一中心验证</text>
+    <text x="253" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">冻结径向核模型</text>
+    <text x="253" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">用开发集的六个中心拟合</text>
+    <text x="253" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">应用于本折留出中心</text>
+    <text x="374" y="166" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">复核样本</text>
+    <text x="374" y="179" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">另 200 名受试者</text>
+    <text x="374" y="191" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">来自相同七个中心</text>
+    <polyline points="180,177 202,177" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="202,177 198.0,175.1 198.0,178.9" fill="#456873" />
+    <polyline points="306,177 329,177" fill="none" stroke="#456873" stroke-width=".8" />
+    <polygon points="329,177 325.0,175.1 325.0,178.9" fill="#456873" />
+  </g>
+  <g id="external-cognition">
+    <text x="464" y="164" fill="#18313c" text-anchor="middle" font-size="7" font-family="Microsoft YaHei" font-weight="bold">认知关联评估</text>
+    <text x="464" y="178" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">评分与实测 MMSE</text>
+    <text x="464" y="190" fill="#18313c" text-anchor="middle" font-size="6.4" font-family="Microsoft YaHei" font-weight="normal">仅参与评估</text>
+    <polyline points="463,120 463,153" fill="none" stroke="#456873" stroke-width=".8" stroke-dasharray="2.8 2.2" />
+    <polygon points="463,153 464.9,149.0 461.1,149.0" fill="#456873" />
+  </g>
+</svg>

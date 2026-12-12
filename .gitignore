@@ -1,0 +1,9 @@
+private/
+MCAD/
+__pycache__/
+*.log
+*.nii
+*.nii.gz
+*.npz
+*.job
+slurm-*.out
